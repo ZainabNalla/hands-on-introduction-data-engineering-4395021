@@ -1,0 +1,130 @@
+[2025-09-19T10:29:43.270+0000] {processor.py:157} INFO - Started process (PID=22764) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:29:43.270+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:29:43.271+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:43.271+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:29:43.280+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:29:43.358+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:43.357+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:example_python_operator
+[2025-09-19T10:29:43.366+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:43.366+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:example_python_operator
+[2025-09-19T10:29:43.373+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:43.372+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:example_python_operator
+[2025-09-19T10:29:43.381+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:43.381+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:29:43.388+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:43.388+0000] {dag.py:2763} INFO - Creating ORM DAG for example_python_operator
+[2025-09-19T10:29:43.395+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:43.394+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:29:43.411+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.144 seconds
+[2025-09-19T10:30:27.544+0000] {processor.py:157} INFO - Started process (PID=23191) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:30:27.545+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:30:27.545+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:27.545+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:30:27.554+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:30:27.570+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:27.570+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:30:27.586+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:27.586+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:30:27.605+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.064 seconds
+[2025-09-19T10:31:12.668+0000] {processor.py:157} INFO - Started process (PID=23588) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:31:12.669+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:31:12.670+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:12.669+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:31:12.678+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:31:12.698+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:12.698+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:12.715+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:12.715+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:31:12.735+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.070 seconds
+[2025-09-19T10:31:58.958+0000] {processor.py:157} INFO - Started process (PID=24095) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:31:58.959+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:31:58.960+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:58.959+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:31:58.968+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:31:58.985+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:58.984+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:59.001+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:59.001+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:31:59.019+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.064 seconds
+[2025-09-19T10:32:45.060+0000] {processor.py:157} INFO - Started process (PID=24610) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:32:45.060+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:32:45.061+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:45.061+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:32:45.069+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:32:45.085+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:45.085+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:45.101+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:45.101+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:32:45.120+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.063 seconds
+[2025-09-19T10:33:30.707+0000] {processor.py:157} INFO - Started process (PID=24958) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:33:30.708+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:33:30.709+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:30.709+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:33:30.718+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:33:30.735+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:30.735+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:33:30.751+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:30.751+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:33:30.770+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.065 seconds
+[2025-09-19T10:34:13.945+0000] {processor.py:157} INFO - Started process (PID=25288) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:34:13.946+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:34:13.946+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:13.946+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:34:13.955+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:34:13.971+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:13.971+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:13.986+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:13.986+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:34:14.003+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.061 seconds
+[2025-09-19T10:34:55.829+0000] {processor.py:157} INFO - Started process (PID=25612) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:34:55.830+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:34:55.831+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:55.830+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:34:55.841+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:34:55.858+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:55.858+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:55.873+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:55.873+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:34:55.890+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.064 seconds
+[2025-09-19T10:35:37.962+0000] {processor.py:157} INFO - Started process (PID=25932) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:35:37.963+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:35:37.963+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:37.963+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:35:37.972+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:35:37.988+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:37.988+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:38.004+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:38.004+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:35:38.021+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.062 seconds
+[2025-09-19T10:36:25.324+0000] {processor.py:157} INFO - Started process (PID=26298) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:36:25.325+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:36:25.326+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:25.325+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:36:25.334+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:36:25.351+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:25.350+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:36:25.366+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:25.366+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:36:25.384+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.062 seconds
+[2025-09-19T10:37:08.244+0000] {processor.py:157} INFO - Started process (PID=26631) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:37:08.245+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:37:08.246+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:08.245+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:37:08.254+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:37:08.271+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:08.271+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:08.288+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:08.288+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:37:08.304+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.063 seconds
+[2025-09-19T10:37:56.556+0000] {processor.py:157} INFO - Started process (PID=26993) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:37:56.557+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:37:56.557+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:56.557+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:37:56.566+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:37:56.582+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:56.582+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:56.598+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:56.598+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:37:56.614+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.061 seconds
+[2025-09-19T10:38:39.356+0000] {processor.py:157} INFO - Started process (PID=27290) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:38:39.357+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:38:39.358+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:39.357+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:38:39.366+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:38:39.382+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:39.382+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:39.397+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:39.397+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:38:39.415+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.062 seconds
+[2025-09-19T10:39:22.103+0000] {processor.py:157} INFO - Started process (PID=27576) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:39:22.104+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:39:22.105+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:22.104+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:39:22.113+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:39:22.129+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:22.129+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:22.145+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:22.145+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:39:22.162+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.061 seconds
+[2025-09-19T10:40:01.112+0000] {processor.py:157} INFO - Started process (PID=27845) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:40:01.113+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:40:01.114+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:01.114+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:40:01.122+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:40:01.139+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:01.138+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:01.154+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:01.154+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:40:01.172+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.062 seconds
+[2025-09-19T10:40:45.456+0000] {processor.py:157} INFO - Started process (PID=28184) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:40:45.457+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:40:45.458+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:45.458+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:40:45.467+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:40:45.484+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:45.484+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:45.500+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:45.499+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:40:45.517+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.063 seconds
+[2025-09-19T10:41:29.304+0000] {processor.py:157} INFO - Started process (PID=28521) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:41:29.305+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:41:29.306+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:29.306+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:41:29.314+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:41:29.331+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:29.330+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:41:29.346+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:29.346+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:41:29.367+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.065 seconds
+[2025-09-19T10:42:20.068+0000] {processor.py:157} INFO - Started process (PID=28934) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:42:20.069+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-09-19T10:42:20.070+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:20.070+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:42:20.079+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_python_operator']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-09-19T10:42:20.095+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:20.095+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:42:20.111+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:20.111+0000] {dag.py:3504} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-09-19T10:42:20.130+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.065 seconds

@@ -1,0 +1,130 @@
+[2025-09-19T10:29:37.088+0000] {processor.py:157} INFO - Started process (PID=22724) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:29:37.089+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:29:37.089+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:37.089+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:29:37.096+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:29:37.174+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:37.174+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:example_skip_dag
+[2025-09-19T10:29:37.183+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:37.182+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:example_skip_dag
+[2025-09-19T10:29:37.190+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:37.190+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:example_skip_dag
+[2025-09-19T10:29:37.199+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:37.199+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:29:37.206+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:37.206+0000] {dag.py:2763} INFO - Creating ORM DAG for example_skip_dag
+[2025-09-19T10:29:37.213+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:37.213+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:29:37.213034+00:00, run_after=2025-09-19T10:29:37.213034+00:00
+[2025-09-19T10:29:37.229+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.144 seconds
+[2025-09-19T10:30:23.541+0000] {processor.py:157} INFO - Started process (PID=23156) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:30:23.542+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:30:23.542+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:23.542+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:30:23.551+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:30:23.566+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:23.566+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:30:23.581+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:23.581+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:30:23.581148+00:00, run_after=2025-09-19T10:30:23.581148+00:00
+[2025-09-19T10:30:23.598+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.060 seconds
+[2025-09-19T10:31:07.527+0000] {processor.py:157} INFO - Started process (PID=23554) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:31:07.528+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:31:07.529+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:07.529+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:31:07.536+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:31:07.552+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:07.551+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:07.568+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:07.568+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:31:07.568330+00:00, run_after=2025-09-19T10:31:07.568330+00:00
+[2025-09-19T10:31:07.586+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.062 seconds
+[2025-09-19T10:31:53.816+0000] {processor.py:157} INFO - Started process (PID=24053) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:31:53.817+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:31:53.818+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:53.818+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:31:53.826+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:31:53.841+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:53.841+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:53.857+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:53.857+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:31:53.857339+00:00, run_after=2025-09-19T10:31:53.857339+00:00
+[2025-09-19T10:31:53.878+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.064 seconds
+[2025-09-19T10:32:39.918+0000] {processor.py:157} INFO - Started process (PID=24559) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:32:39.919+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:32:39.920+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:39.919+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:32:39.926+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:32:39.941+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:39.940+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:39.956+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:39.956+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:32:39.956330+00:00, run_after=2025-09-19T10:32:39.956330+00:00
+[2025-09-19T10:32:39.975+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.060 seconds
+[2025-09-19T10:33:25.564+0000] {processor.py:157} INFO - Started process (PID=24919) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:33:25.564+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:33:25.565+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:25.565+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:33:25.572+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:33:25.588+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:25.588+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:33:25.605+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:25.604+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:33:25.604782+00:00, run_after=2025-09-19T10:33:25.604782+00:00
+[2025-09-19T10:33:25.623+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.062 seconds
+[2025-09-19T10:34:08.978+0000] {processor.py:157} INFO - Started process (PID=25255) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:34:08.979+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:34:08.980+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:08.980+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:34:08.986+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:34:09.001+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:09.001+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:09.016+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:09.016+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:34:09.016403+00:00, run_after=2025-09-19T10:34:09.016403+00:00
+[2025-09-19T10:34:09.033+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.058 seconds
+[2025-09-19T10:34:50.690+0000] {processor.py:157} INFO - Started process (PID=25573) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:34:50.691+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:34:50.692+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:50.691+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:34:50.698+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:34:50.714+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:50.713+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:50.730+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:50.729+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:34:50.729774+00:00, run_after=2025-09-19T10:34:50.729774+00:00
+[2025-09-19T10:34:50.746+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.059 seconds
+[2025-09-19T10:35:32.451+0000] {processor.py:157} INFO - Started process (PID=25892) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:35:32.452+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:35:32.453+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:32.453+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:35:32.460+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:35:32.475+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:32.475+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:32.493+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:32.492+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:35:32.492717+00:00, run_after=2025-09-19T10:35:32.492717+00:00
+[2025-09-19T10:35:32.511+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.062 seconds
+[2025-09-19T10:36:14.750+0000] {processor.py:157} INFO - Started process (PID=26215) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:36:14.751+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:36:14.752+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:14.752+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:36:14.759+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:36:14.773+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:14.773+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:36:14.789+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:14.789+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:36:14.788930+00:00, run_after=2025-09-19T10:36:14.788930+00:00
+[2025-09-19T10:36:14.808+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.060 seconds
+[2025-09-19T10:36:59.044+0000] {processor.py:157} INFO - Started process (PID=26554) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:36:59.045+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:36:59.046+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:59.045+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:36:59.052+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:36:59.067+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:59.067+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:36:59.083+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:59.083+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:36:59.082827+00:00, run_after=2025-09-19T10:36:59.082827+00:00
+[2025-09-19T10:36:59.100+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.058 seconds
+[2025-09-19T10:37:41.856+0000] {processor.py:157} INFO - Started process (PID=26884) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:37:41.856+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:37:41.857+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:41.857+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:37:41.864+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:37:41.878+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:41.878+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:41.894+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:41.894+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:37:41.894090+00:00, run_after=2025-09-19T10:37:41.894090+00:00
+[2025-09-19T10:37:41.912+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.059 seconds
+[2025-09-19T10:38:26.263+0000] {processor.py:157} INFO - Started process (PID=27204) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:38:26.264+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:38:26.265+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:26.264+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:38:26.271+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:38:26.285+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:26.285+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:26.300+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:26.300+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:38:26.300062+00:00, run_after=2025-09-19T10:38:26.300062+00:00
+[2025-09-19T10:38:26.317+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.057 seconds
+[2025-09-19T10:39:10.300+0000] {processor.py:157} INFO - Started process (PID=27496) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:39:10.301+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:39:10.302+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:10.301+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:39:10.308+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:39:10.323+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:10.323+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:10.339+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:10.338+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:39:10.338647+00:00, run_after=2025-09-19T10:39:10.338647+00:00
+[2025-09-19T10:39:10.356+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.059 seconds
+[2025-09-19T10:39:49.894+0000] {processor.py:157} INFO - Started process (PID=27764) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:39:49.895+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:39:49.896+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:49.896+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:39:49.903+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:39:49.917+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:49.916+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:49.933+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:49.933+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:39:49.932853+00:00, run_after=2025-09-19T10:39:49.932853+00:00
+[2025-09-19T10:39:49.951+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.060 seconds
+[2025-09-19T10:40:34.188+0000] {processor.py:157} INFO - Started process (PID=28097) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:40:34.189+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:40:34.190+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:34.189+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:40:34.196+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:40:34.210+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:34.210+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:34.225+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:34.225+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:40:34.225138+00:00, run_after=2025-09-19T10:40:34.225138+00:00
+[2025-09-19T10:40:34.241+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.055 seconds
+[2025-09-19T10:41:17.695+0000] {processor.py:157} INFO - Started process (PID=28434) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:41:17.696+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:41:17.697+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:17.696+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:41:17.703+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:41:17.721+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:17.721+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:41:17.753+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:17.752+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:41:17.752702+00:00, run_after=2025-09-19T10:41:17.752702+00:00
+[2025-09-19T10:41:17.774+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.081 seconds
+[2025-09-19T10:42:04.224+0000] {processor.py:157} INFO - Started process (PID=28791) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:42:04.225+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-19T10:42:04.225+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:04.225+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:42:04.232+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_skip_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-19T10:42:04.247+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:04.247+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:42:04.263+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:04.263+0000] {dag.py:3504} INFO - Setting next_dagrun for example_skip_dag to 2025-09-18T10:42:04.263410+00:00, run_after=2025-09-19T10:42:04.263410+00:00
+[2025-09-19T10:42:04.286+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.066 seconds

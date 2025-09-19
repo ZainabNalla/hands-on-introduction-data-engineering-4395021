@@ -1,0 +1,130 @@
+[2025-09-19T10:29:38.321+0000] {processor.py:157} INFO - Started process (PID=22732) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:29:38.322+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:29:38.322+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:38.322+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:29:38.340+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:29:38.471+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:38.470+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:example_params_ui_tutorial
+[2025-09-19T10:29:38.480+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:38.479+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:example_params_ui_tutorial
+[2025-09-19T10:29:38.485+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:38.485+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:example_params_ui_tutorial
+[2025-09-19T10:29:38.493+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:38.493+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:29:38.500+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:38.500+0000] {dag.py:2763} INFO - Creating ORM DAG for example_params_ui_tutorial
+[2025-09-19T10:29:38.507+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:38.507+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:29:38.523+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.204 seconds
+[2025-09-19T10:30:24.674+0000] {processor.py:157} INFO - Started process (PID=23172) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:30:24.674+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:30:24.675+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:24.675+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:30:24.693+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:30:24.720+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:24.720+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:30:24.735+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:24.735+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:30:24.753+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.082 seconds
+[2025-09-19T10:31:08.668+0000] {processor.py:157} INFO - Started process (PID=23562) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:31:08.669+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:31:08.670+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:08.670+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:31:08.689+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:31:08.716+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:08.716+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:08.731+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:08.731+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:31:08.748+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.082 seconds
+[2025-09-19T10:31:54.958+0000] {processor.py:157} INFO - Started process (PID=24064) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:31:54.959+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:31:54.960+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:54.959+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:31:54.978+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:31:55.005+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:55.004+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:55.021+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:55.021+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:31:55.038+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.083 seconds
+[2025-09-19T10:32:41.060+0000] {processor.py:157} INFO - Started process (PID=24576) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:32:41.060+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:32:41.061+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:41.061+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:32:41.080+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:32:41.106+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:41.106+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:41.121+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:41.121+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:32:41.138+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.081 seconds
+[2025-09-19T10:33:26.160+0000] {processor.py:157} INFO - Started process (PID=24926) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:33:26.161+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:33:26.161+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:26.161+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:33:26.180+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:33:26.208+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:26.208+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:33:26.224+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:26.224+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:33:26.241+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.084 seconds
+[2025-09-19T10:34:10.112+0000] {processor.py:157} INFO - Started process (PID=25257) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:34:10.112+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:34:10.113+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:10.113+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:34:10.132+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:34:10.157+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:10.157+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:10.173+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:10.172+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:34:10.189+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.080 seconds
+[2025-09-19T10:34:51.824+0000] {processor.py:157} INFO - Started process (PID=25581) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:34:51.825+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:34:51.825+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:51.825+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:34:51.844+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:34:51.870+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:51.869+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:51.885+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:51.884+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:34:51.901+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.080 seconds
+[2025-09-19T10:35:33.589+0000] {processor.py:157} INFO - Started process (PID=25894) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:35:33.590+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:35:33.590+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:33.590+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:35:33.609+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:35:33.635+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:33.635+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:33.651+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:33.651+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:35:33.669+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.083 seconds
+[2025-09-19T10:36:15.685+0000] {processor.py:157} INFO - Started process (PID=26223) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:36:15.686+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:36:15.687+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:15.687+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:36:15.705+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:36:15.731+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:15.731+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:36:15.748+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:15.747+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:36:15.766+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.084 seconds
+[2025-09-19T10:37:00.178+0000] {processor.py:157} INFO - Started process (PID=26567) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:37:00.179+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:37:00.180+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:00.179+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:37:00.198+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:37:00.224+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:00.224+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:00.239+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:00.239+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:37:00.256+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.080 seconds
+[2025-09-19T10:37:42.989+0000] {processor.py:157} INFO - Started process (PID=26892) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:37:42.990+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:37:42.991+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:42.990+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:37:43.011+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:37:43.039+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:43.038+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:43.054+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:43.054+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:37:43.071+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.085 seconds
+[2025-09-19T10:38:27.472+0000] {processor.py:157} INFO - Started process (PID=27206) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:38:27.473+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:38:27.473+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:27.473+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:38:27.492+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:38:27.517+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:27.517+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:27.533+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:27.533+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:38:27.550+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.081 seconds
+[2025-09-19T10:39:11.442+0000] {processor.py:157} INFO - Started process (PID=27504) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:39:11.442+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:39:11.443+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:11.443+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:39:11.462+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:39:11.487+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:11.487+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:11.502+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:11.502+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:39:11.518+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.079 seconds
+[2025-09-19T10:39:51.033+0000] {processor.py:157} INFO - Started process (PID=27773) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:39:51.034+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:39:51.035+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:51.035+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:39:51.053+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:39:51.079+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:51.078+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:51.094+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:51.094+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:39:51.110+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.079 seconds
+[2025-09-19T10:40:35.196+0000] {processor.py:157} INFO - Started process (PID=28111) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:40:35.197+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:40:35.198+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:35.198+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:40:35.216+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:40:35.242+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:35.241+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:35.257+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:35.257+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:40:35.272+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.079 seconds
+[2025-09-19T10:41:18.821+0000] {processor.py:157} INFO - Started process (PID=28442) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:41:18.822+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:41:18.823+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:18.823+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:41:18.849+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:41:18.890+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:18.890+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:41:18.905+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:18.905+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:41:18.924+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.105 seconds
+[2025-09-19T10:42:05.297+0000] {processor.py:157} INFO - Started process (PID=28795) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:42:05.298+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py for tasks to queue
+[2025-09-19T10:42:05.299+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:05.299+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:42:05.317+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_params_ui_tutorial']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py
+[2025-09-19T10:42:05.343+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:05.343+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:42:05.359+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:05.358+0000] {dag.py:3504} INFO - Setting next_dagrun for example_params_ui_tutorial to None, run_after=None
+[2025-09-19T10:42:05.376+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_params_ui_tutorial.py took 0.082 seconds

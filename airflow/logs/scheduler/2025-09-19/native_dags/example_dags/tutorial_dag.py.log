@@ -1,0 +1,137 @@
+[2025-09-19T10:29:18.860+0000] {processor.py:157} INFO - Started process (PID=22531) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:29:18.861+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:29:18.862+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:18.861+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:29:18.869+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:29:18.953+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:18.953+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:tutorial_dag
+[2025-09-19T10:29:18.962+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:18.962+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:tutorial_dag
+[2025-09-19T10:29:18.968+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:18.968+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:tutorial_dag
+[2025-09-19T10:29:18.976+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:18.976+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:29:18.984+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:18.983+0000] {dag.py:2763} INFO - Creating ORM DAG for tutorial_dag
+[2025-09-19T10:29:18.991+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:18.991+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:29:19.013+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.156 seconds
+[2025-09-19T10:30:08.119+0000] {processor.py:157} INFO - Started process (PID=23039) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:30:08.120+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:30:08.120+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:08.120+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:30:08.125+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:30:08.140+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:08.140+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:30:08.155+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:08.155+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:30:08.170+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.054 seconds
+[2025-09-19T10:30:50.475+0000] {processor.py:157} INFO - Started process (PID=23443) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:30:50.476+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:30:50.476+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:50.476+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:30:50.481+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:30:50.497+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:50.496+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:30:50.512+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:50.512+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:30:50.528+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.056 seconds
+[2025-09-19T10:31:35.515+0000] {processor.py:157} INFO - Started process (PID=23819) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:31:35.516+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:31:35.516+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:35.516+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:31:35.521+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:31:35.536+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:35.536+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:35.552+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:35.552+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:31:35.570+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.058 seconds
+[2025-09-19T10:32:20.491+0000] {processor.py:157} INFO - Started process (PID=24309) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:32:20.492+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:32:20.493+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:20.493+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:32:20.498+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:32:20.513+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:20.513+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:20.529+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:20.529+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:32:20.547+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.058 seconds
+[2025-09-19T10:33:08.191+0000] {processor.py:157} INFO - Started process (PID=24789) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:33:08.192+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:33:08.192+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:08.192+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:33:08.197+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:33:08.212+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:08.212+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:33:08.228+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:08.227+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:33:08.245+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.056 seconds
+[2025-09-19T10:33:50.975+0000] {processor.py:157} INFO - Started process (PID=25115) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:33:50.976+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:33:50.977+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:50.977+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:33:50.983+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:33:51.005+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:51.004+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:33:51.024+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:51.024+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:33:51.041+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.070 seconds
+[2025-09-19T10:34:34.138+0000] {processor.py:157} INFO - Started process (PID=25445) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:34:34.139+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:34:34.140+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:34.139+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:34:34.144+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:34:34.159+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:34.158+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:34.174+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:34.174+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:34:34.190+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.055 seconds
+[2025-09-19T10:35:13.987+0000] {processor.py:157} INFO - Started process (PID=25754) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:35:13.988+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:35:13.988+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:13.988+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:35:13.994+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:35:14.009+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:14.009+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:14.027+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:14.027+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:35:14.051+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.067 seconds
+[2025-09-19T10:35:54.532+0000] {processor.py:157} INFO - Started process (PID=26063) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:35:54.532+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:35:54.533+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:54.533+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:35:54.538+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:35:54.553+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:54.552+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:54.569+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:54.569+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:35:54.586+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.057 seconds
+[2025-09-19T10:36:39.916+0000] {processor.py:157} INFO - Started process (PID=26416) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:36:39.917+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:36:39.918+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:39.918+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:36:39.922+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:36:39.937+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:39.937+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:36:39.952+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:39.952+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:36:39.969+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.056 seconds
+[2025-09-19T10:37:22.524+0000] {processor.py:157} INFO - Started process (PID=26735) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:37:22.525+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:37:22.526+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:22.525+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:37:22.530+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:37:22.546+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:22.546+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:22.561+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:22.561+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:37:22.581+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.060 seconds
+[2025-09-19T10:38:08.568+0000] {processor.py:157} INFO - Started process (PID=27088) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:38:08.569+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:38:08.570+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:08.569+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:38:08.574+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:38:08.589+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:08.589+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:08.606+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:08.606+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:38:08.624+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.059 seconds
+[2025-09-19T10:38:50.801+0000] {processor.py:157} INFO - Started process (PID=27373) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:38:50.801+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:38:50.802+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:50.802+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:38:50.807+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:38:50.821+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:50.821+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:50.836+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:50.835+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:38:50.851+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.053 seconds
+[2025-09-19T10:39:32.239+0000] {processor.py:157} INFO - Started process (PID=27645) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:39:32.240+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:39:32.241+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:32.240+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:39:32.245+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:39:32.259+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:32.259+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:32.275+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:32.275+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:39:32.291+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.055 seconds
+[2025-09-19T10:40:11.993+0000] {processor.py:157} INFO - Started process (PID=27930) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:40:11.994+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:40:11.995+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:11.995+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:40:12.000+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:40:12.014+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:12.014+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:12.029+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:12.029+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:40:12.048+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.057 seconds
+[2025-09-19T10:40:44.323+0000] {processor.py:157} INFO - Started process (PID=28176) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:40:44.323+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:40:44.324+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:44.324+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:40:44.329+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:40:44.347+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:44.347+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:44.362+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:44.362+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:40:44.381+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.061 seconds
+[2025-09-19T10:41:28.710+0000] {processor.py:157} INFO - Started process (PID=28513) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:41:28.711+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:41:28.712+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:28.711+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:41:28.716+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:41:28.731+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:28.731+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:41:28.747+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:28.747+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:41:28.764+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.057 seconds
+[2025-09-19T10:42:16.643+0000] {processor.py:157} INFO - Started process (PID=28905) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:42:16.644+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py for tasks to queue
+[2025-09-19T10:42:16.645+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:16.645+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:42:16.649+0000] {processor.py:836} INFO - DAG(s) dict_keys(['tutorial_dag']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py
+[2025-09-19T10:42:16.665+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:16.665+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:42:16.681+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:16.681+0000] {dag.py:3504} INFO - Setting next_dagrun for tutorial_dag to None, run_after=None
+[2025-09-19T10:42:16.696+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/tutorial_dag.py took 0.056 seconds

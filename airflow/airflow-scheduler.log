@@ -1,0 +1,15 @@
+2025-09-19 10:29:13,848 INFO - Starting the scheduler
+2025-09-19 10:29:13,849 INFO - Processing each file at most -1 times
+2025-09-19 10:29:13,854 INFO - Launched DagFileProcessorManager with pid: 22472
+2025-09-19 10:29:13,856 INFO - Resetting orphaned tasks for active dag runs
+2025-09-19 10:29:13,863 INFO - Configured default timezone Timezone('UTC')
+2025-09-19 10:34:14,064 INFO - Resetting orphaned tasks for active dag runs
+2025-09-19 10:39:14,219 INFO - Resetting orphaned tasks for active dag runs
+2025-09-19 10:42:25,063 INFO - Exiting gracefully upon receiving signal 15
+2025-09-19 10:42:26,068 INFO - Sending Signals.SIGTERM to group 22472. PIDs of all processes in the group: [22472]
+2025-09-19 10:42:26,069 INFO - Sending the signal Signals.SIGTERM to group 22472
+2025-09-19 10:42:26,242 INFO - Process psutil.Process(pid=22472, status='terminated', exitcode=0, started='10:29:13') (22472) terminated with exit code 0
+2025-09-19 10:42:26,244 INFO - Sending Signals.SIGTERM to group 22472. PIDs of all processes in the group: []
+2025-09-19 10:42:26,245 INFO - Sending the signal Signals.SIGTERM to group 22472
+2025-09-19 10:42:26,245 INFO - Sending the signal Signals.SIGTERM to process 22472 as process group is missing.
+2025-09-19 10:42:26,245 INFO - Exited execute loop

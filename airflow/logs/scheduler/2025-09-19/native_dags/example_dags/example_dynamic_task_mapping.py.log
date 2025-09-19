@@ -1,0 +1,123 @@
+[2025-09-19T10:29:54.460+0000] {processor.py:157} INFO - Started process (PID=22854) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:29:54.461+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:29:54.462+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:54.461+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:29:54.471+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:29:54.547+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:54.547+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:example_dynamic_task_mapping
+[2025-09-19T10:29:54.556+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:54.556+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:example_dynamic_task_mapping
+[2025-09-19T10:29:54.572+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:54.572+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:example_dynamic_task_mapping
+[2025-09-19T10:29:54.585+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:54.585+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:29:54.600+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:54.600+0000] {dag.py:2763} INFO - Creating ORM DAG for example_dynamic_task_mapping
+[2025-09-19T10:29:54.612+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:54.612+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:29:54.633+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.176 seconds
+[2025-09-19T10:30:40.089+0000] {processor.py:157} INFO - Started process (PID=23315) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:30:40.090+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:30:40.091+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:40.091+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:30:40.098+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:30:40.111+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:40.110+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:30:40.127+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:40.126+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:30:40.143+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.056 seconds
+[2025-09-19T10:31:25.229+0000] {processor.py:157} INFO - Started process (PID=23707) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:31:25.229+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:31:25.230+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:25.230+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:31:25.240+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:31:25.253+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:25.253+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:25.269+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:25.269+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:31:25.287+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.061 seconds
+[2025-09-19T10:32:11.471+0000] {processor.py:157} INFO - Started process (PID=24223) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:32:11.471+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:32:11.472+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:11.472+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:32:11.479+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:32:11.492+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:11.492+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:11.508+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:11.508+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:32:11.525+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.057 seconds
+[2025-09-19T10:32:58.048+0000] {processor.py:157} INFO - Started process (PID=24711) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:32:58.049+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:32:58.050+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:58.050+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:32:58.057+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:32:58.070+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:58.070+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:58.086+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:58.086+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:32:58.103+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.057 seconds
+[2025-09-19T10:33:41.582+0000] {processor.py:157} INFO - Started process (PID=25039) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:33:41.583+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:33:41.584+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:41.584+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:33:41.590+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:33:41.604+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:41.603+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:33:41.619+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:41.619+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:33:41.637+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.058 seconds
+[2025-09-19T10:34:27.354+0000] {processor.py:157} INFO - Started process (PID=25391) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:34:27.355+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:34:27.356+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:27.356+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:34:27.363+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:34:27.376+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:27.376+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:27.392+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:27.392+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:34:27.409+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.058 seconds
+[2025-09-19T10:35:08.705+0000] {processor.py:157} INFO - Started process (PID=25714) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:35:08.706+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:35:08.707+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:08.707+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:35:08.716+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:35:08.734+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:08.734+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:08.749+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:08.749+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:35:08.765+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.063 seconds
+[2025-09-19T10:35:49.978+0000] {processor.py:157} INFO - Started process (PID=26026) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:35:49.978+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:35:49.979+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:49.979+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:35:49.986+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:35:49.999+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:49.999+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:50.015+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:50.015+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:35:50.033+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.058 seconds
+[2025-09-19T10:36:35.395+0000] {processor.py:157} INFO - Started process (PID=26377) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:36:35.396+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:36:35.397+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:35.396+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:36:35.403+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:36:35.416+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:35.416+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:36:35.432+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:35.432+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:36:35.449+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.057 seconds
+[2025-09-19T10:37:18.427+0000] {processor.py:157} INFO - Started process (PID=26710) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:37:18.427+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:37:18.428+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:18.428+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:37:18.435+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:37:18.448+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:18.448+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:18.466+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:18.466+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:37:18.483+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.059 seconds
+[2025-09-19T10:38:06.318+0000] {processor.py:157} INFO - Started process (PID=27066) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:38:06.318+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:38:06.319+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:06.319+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:38:06.326+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:38:06.339+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:06.339+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:06.354+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:06.354+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:38:06.372+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.058 seconds
+[2025-09-19T10:38:49.639+0000] {processor.py:157} INFO - Started process (PID=27359) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:38:49.639+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:38:49.640+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:49.640+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:38:49.647+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:38:49.660+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:49.659+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:49.676+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:49.675+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:38:49.694+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.058 seconds
+[2025-09-19T10:39:43.510+0000] {processor.py:157} INFO - Started process (PID=27721) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:39:43.511+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:39:43.512+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:43.511+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:39:43.519+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:39:43.531+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:43.531+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:43.548+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:43.548+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:39:43.564+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.057 seconds
+[2025-09-19T10:40:38.839+0000] {processor.py:157} INFO - Started process (PID=28141) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:40:38.839+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:40:38.840+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:38.840+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:40:38.847+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:40:38.860+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:38.859+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:38.875+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:38.875+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:40:38.890+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.055 seconds
+[2025-09-19T10:41:22.802+0000] {processor.py:157} INFO - Started process (PID=28472) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:41:22.803+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:41:22.804+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:22.803+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:41:22.810+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:41:22.823+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:22.823+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:41:22.838+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:22.838+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:41:22.855+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.056 seconds
+[2025-09-19T10:42:10.437+0000] {processor.py:157} INFO - Started process (PID=28849) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:42:10.438+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py for tasks to queue
+[2025-09-19T10:42:10.439+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:10.439+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:42:10.446+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_dynamic_task_mapping']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py
+[2025-09-19T10:42:10.459+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:10.459+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:42:10.476+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:42:10.476+0000] {dag.py:3504} INFO - Setting next_dagrun for example_dynamic_task_mapping to 2022-03-04T00:00:00+00:00, run_after=2022-03-05T00:00:00+00:00
+[2025-09-19T10:42:10.494+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_dynamic_task_mapping.py took 0.059 seconds

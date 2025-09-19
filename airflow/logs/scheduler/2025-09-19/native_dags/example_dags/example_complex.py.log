@@ -1,0 +1,123 @@
+[2025-09-19T10:29:51.388+0000] {processor.py:157} INFO - Started process (PID=22832) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:29:51.388+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:29:51.389+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:51.389+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:29:51.399+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:29:51.481+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:51.480+0000] {manager.py:504} INFO - Created Permission View: can edit on DAG:example_complex
+[2025-09-19T10:29:51.489+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:51.489+0000] {manager.py:504} INFO - Created Permission View: can delete on DAG:example_complex
+[2025-09-19T10:29:51.495+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:51.495+0000] {manager.py:504} INFO - Created Permission View: can read on DAG:example_complex
+[2025-09-19T10:29:51.504+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:51.504+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:29:51.511+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:51.511+0000] {dag.py:2763} INFO - Creating ORM DAG for example_complex
+[2025-09-19T10:29:51.518+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:29:51.518+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:29:51.536+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.151 seconds
+[2025-09-19T10:30:36.682+0000] {processor.py:157} INFO - Started process (PID=23274) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:30:36.683+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:30:36.683+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:36.683+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:30:36.692+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:30:36.712+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:36.712+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:30:36.728+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:30:36.728+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:30:36.748+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.069 seconds
+[2025-09-19T10:31:22.363+0000] {processor.py:157} INFO - Started process (PID=23672) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:31:22.364+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:31:22.365+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:22.365+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:31:22.375+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:31:22.397+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:22.397+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:31:22.413+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:31:22.413+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:31:22.431+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.071 seconds
+[2025-09-19T10:32:08.498+0000] {processor.py:157} INFO - Started process (PID=24196) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:32:08.499+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:32:08.500+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:08.500+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:32:08.511+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:32:08.533+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:08.533+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:08.549+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:08.549+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:32:08.571+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.076 seconds
+[2025-09-19T10:32:55.336+0000] {processor.py:157} INFO - Started process (PID=24688) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:32:55.337+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:32:55.338+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:55.337+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:32:55.346+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:32:55.368+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:55.368+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:32:55.384+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:32:55.384+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:32:55.401+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.068 seconds
+[2025-09-19T10:33:38.572+0000] {processor.py:157} INFO - Started process (PID=25021) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:33:38.573+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:33:38.574+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:38.574+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:33:38.582+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:33:38.603+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:38.603+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:33:38.619+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:33:38.619+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:33:38.635+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.066 seconds
+[2025-09-19T10:34:23.854+0000] {processor.py:157} INFO - Started process (PID=25367) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:34:23.855+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:34:23.856+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:23.855+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:34:23.864+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:34:23.885+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:23.885+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:34:23.901+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:34:23.901+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:34:23.918+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.066 seconds
+[2025-09-19T10:35:05.980+0000] {processor.py:157} INFO - Started process (PID=25685) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:35:05.981+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:35:05.982+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:05.982+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:35:05.990+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:35:06.012+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:06.012+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:06.027+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:06.027+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:35:06.044+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.066 seconds
+[2025-09-19T10:35:47.589+0000] {processor.py:157} INFO - Started process (PID=26009) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:35:47.590+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:35:47.590+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:47.590+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:35:47.599+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:35:47.620+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:47.620+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:35:47.637+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:35:47.636+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:35:47.653+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.067 seconds
+[2025-09-19T10:36:32.202+0000] {processor.py:157} INFO - Started process (PID=26348) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:36:32.203+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:36:32.204+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:32.204+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:36:32.212+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:36:32.233+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:32.233+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:36:32.249+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:36:32.248+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:36:32.265+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.066 seconds
+[2025-09-19T10:37:16.026+0000] {processor.py:157} INFO - Started process (PID=26681) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:37:16.027+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:37:16.028+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:16.028+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:37:16.036+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:37:16.057+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:16.057+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:37:16.073+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:37:16.072+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:37:16.090+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.066 seconds
+[2025-09-19T10:38:03.428+0000] {processor.py:157} INFO - Started process (PID=27049) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:38:03.429+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:38:03.430+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:03.430+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:38:03.438+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:38:03.461+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:03.461+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:03.476+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:03.476+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:38:03.494+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.069 seconds
+[2025-09-19T10:38:47.925+0000] {processor.py:157} INFO - Started process (PID=27349) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:38:47.926+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:38:47.927+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:47.926+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:38:47.939+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:38:47.968+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:47.968+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:38:47.983+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:38:47.983+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:38:47.998+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.077 seconds
+[2025-09-19T10:39:30.273+0000] {processor.py:157} INFO - Started process (PID=27634) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:39:30.274+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:39:30.274+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:30.274+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:39:30.283+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:39:30.304+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:30.304+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:39:30.321+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:39:30.320+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:39:30.337+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.067 seconds
+[2025-09-19T10:40:22.918+0000] {processor.py:157} INFO - Started process (PID=28016) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:40:22.919+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:40:22.919+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:22.919+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:40:22.928+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:40:22.948+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:22.948+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:40:22.964+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:40:22.963+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:40:22.980+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.064 seconds
+[2025-09-19T10:41:08.541+0000] {processor.py:157} INFO - Started process (PID=28363) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:41:08.542+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:41:08.543+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:08.542+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:41:08.551+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:41:08.572+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:08.571+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:41:08.587+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:08.587+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:41:08.604+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.066 seconds
+[2025-09-19T10:41:53.005+0000] {processor.py:157} INFO - Started process (PID=28706) to work on /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:41:53.006+0000] {processor.py:826} INFO - Processing file /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py for tasks to queue
+[2025-09-19T10:41:53.007+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:53.007+0000] {dagbag.py:541} INFO - Filling up the DagBag from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:41:53.015+0000] {processor.py:836} INFO - DAG(s) dict_keys(['example_complex']) retrieved from /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py
+[2025-09-19T10:41:53.037+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:53.037+0000] {dag.py:2742} INFO - Sync 1 DAGs
+[2025-09-19T10:41:53.053+0000] {logging_mixin.py:150} INFO - [2025-09-19T10:41:53.053+0000] {dag.py:3504} INFO - Setting next_dagrun for example_complex to None, run_after=None
+[2025-09-19T10:41:53.070+0000] {processor.py:179} INFO - Processing /home/vscode/.local/lib/python3.10/site-packages/airflow/example_dags/example_complex.py took 0.067 seconds
